@@ -1,0 +1,9 @@
+Lexifina's own work in this repository (structure, metadata, commit history, tools) is dedicated to the public domain under CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/
+
+The decisions are official texts of the courts and of the Fatwa and Legislation Department of the State of Kuwait. Kuwait's Law No. 75 of 2019 on Copyright and Related Rights (art. 4) excludes official texts, including laws, judicial rulings and their official translations, from copyright protection.
+
+- law.gov.kw (Fatwa and Legislation Department, State of Kuwait): archived copies held by the Internet Archive (https://web.archive.org/); no separate licence is stated by the source.
+- mohamah.net (محاماة نت): reproductions of Kuwaiti court principles and rulings, freely readable at https://www.mohamah.net/law/ ; the site states no licence for them. Only the court texts it reproduces are copied here, with the page named in each file and commit.
+- Constitutional Court of Kuwait (www.cck.moj.gov.kw): the court's published volumes, archived copies held by the Internet Archive.
+
+They are reproduced for free, non-commercial public access. Protected matters are left out (see README). Anyone affected by a decision here can ask for it to be removed by opening an issue.

@@ -1,0 +1,3 @@
+# How this repository was made
+
+Built by Lexifina's kwcaselaw scripts. fetch.py reads mohamah.net's Kuwaiti categories through its WordPress API (categories 4997, 8561 and 3541) and Internet Archive copies (exact status-200 captures) of the Constitutional Court's published volumes. principles.py cuts each post into principles at their citations (`الطعن <number>/<year> <chamber> جلسة <d/m/y>`), grouped per judgment; build.py writes one file and one commit per decision in decision-date order, keeps the decisions already in the repository (law.gov.kw archive copies) unchanged, and leaves out protected matters. To check a decision, open the URL in its `Source:` trailer.

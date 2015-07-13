@@ -1,0 +1,11 @@
+{
+  "path": "kuwait/national/caselaw",
+  "name": "Kuwait: court rulings and advisory opinions",
+  "language": "ar",
+  "kind": "judgments",
+  "history": "in-force",
+  "in_force_trailer": "In-force",
+  "corpus": "kw/national/caselaw",
+  "coverage": "1,460 decisions, one file and one commit each, dated the day decided",
+  "record_note": "Court decisions, not laws. Published by Lexifina for free, non-commercial public access, with the source named. The terms the decisions are reused under are in LICENSE."
+}
