@@ -1,4 +1,4 @@
-# Kuwait: court rulings and advisory opinions (private)
+# Kuwait: court rulings and advisory opinions
 
 Rulings of the Court of Cassation (محكمة التمييز) and advisory opinions of the Fatwa and Legislation Department, one commit per record, dated at noon Asia/Kuwait on the day of the ruling or opinion. Protected categories (personal status, juvenile, sexual offences) are excluded.
 
